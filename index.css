@@ -1,0 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
+* {
+    font-family: "Geomini", sans-serif;
+    color: black;
+}
+
+/* h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Geist Pixel", sans-serif;
+} */
+
+
+
+
+.faltu {
+
+    color: rgb(0, 200, 255);
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 0;
+}
+
+
+.main {
+
+    font-weight: 800;
+    text-align: center;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* div css start */
+
+.prarent-div {
+    width: 1100px;
+
+    padding: 0%;
+
+
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.prarent-div>div {
+
+    width: calc((100% / 3) - (40px / 3));
+    height: 300px;
+    background-color: #f1f1f1;
+    border: 1px solid #ffffff;
+    border-top: 3px solid #00c8ff;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+
+
+
+
+}
+
+/* h1:hover {
+    color: red;
+} */
+
+/* .prarent-div div:hover {
+
+    height: 280px;
+} */
+
+.prarent-div div:nth-child(3n - 1) {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+#no {
+
+    font-size: 30px;
+    color: #00c8ff;
+}
+
+div i {
+
+    color: gold;
+}
+
+.one p {
+
+    font-style: italic;
+    font-size: 15px;
+}
+
+/* div css end */
+
+/* min-prarent css :start */
+
+.min-prarent {
+
+    width: calc(100%);
+    height: 50px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.logo {
+
+    width: 36px;
+    height: 36px;
+    background-color: #00c8ff;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    font-weight: 900;
+    font-size: 10px;
+    color: #ffffff;
+
+
+}
+
+.name {
+
+    width: 80%;
+    height: 50px;
+
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.i {
+    font-size: 10px;
+}
+
+
+/* min-prarent css :end */
+
+
+
+/* about section start  */
+
+.about {
+
+    background-color: rgb(235, 251, 255);
+}
+
+
+.fast {
+    color: rgb(0, 200, 255);
+    text-align: center;
+    padding-top: 50px;
+}
+
+.about h1 {
+
+    text-align: center;
+    font-weight: 900;
+}
+
+
+/* div css start */
+
+.about-prarent {
+    width: 1100px;
+    /* border: 2px solid red; */
+    margin: 10px auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 50px;
+
+}
+
+.about-prarent>div {
+
+    width: calc((100% / 2) - (20px /2));
+    height: 380px;
+    border: 2px solid #03baf2;
+    box-sizing: border-box;
+    border-radius: 20px;
+
+
+}
+
+.turn {
+
+    margin-right: auto;
+    background-color: #03baf2;
+    box-sizing: border-box;
+    padding: 30px;
+    color: white;
+    font-size: 12px;
+
+}
+
+.h2 {
+    font-size: 24px;
+}
+
+.turn * {
+    color: #ffffff;
+
+
+}
+
+.make {
+    margin-left: auto;
+    box-sizing: border-box;
+}
+
+.min-about-div {
+
+    width: 100%;
+    height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.min-about-div div {
+
+    width: calc((100% / 3) - 20px);
+
+    height: 35px;
+    border: 2px solid #ffffff;
+    box-sizing: border-box;
+
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 6px;
+
+    padding-left: 4px;
+
+}
+
+
+.min-about-div i {
+
+    font-size: 20px;
+    
+}
+
+.whatsapp:hover {
+
+    background-color: green;
+}
+
+.whatsapp {
+    transition: all ease 1s;
+}
+
+.min-about-div {
+
+    margin-right: 10px;
+}
+
+.contact i {
+
+    box-sizing: border-box;
+
+}
+
+.contact:hover {
+
+    background-color: #2f00ff;
+
+}
+
+.contact {
+    margin-left: 10px;
+    transition: all ease 1s;
+   
+}
+
+
+/* make div css start  */
+
+.make {
+
+    padding: 20px;
+    box-sizing: border-box;
+    font-size: 12px;
+}
+
+.p {
+    color: #00c8ff;
+}
+
+.how {
+    font-size: 24px;
+}
+
+.make>i {
+    color:rgb(0, 200, 255);
+}
+
+.min-about-divi i {
+    color: black;
+}
+
+ #h i {
+
+    color: #000;
+}
+
+#jd {
+    padding: 40px;
+}
+
+#h div {
+
+    border: 2px solid black;
+}
+
+/* make div css end */
+
+/* div css end */
+
+/* about section end */
+
+/* prodact section css start  */
+
+.prodact {
+
+    width: 300px;
+    height: 500px;
+    border: 2px solid black;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.prodact div {
+
+    width: 300px;
+    height: 250px;
+    border: 2px solid beige;
+    box-sizing: border-box;
+}
+
+.photo {
+    border-radius: 20px 20px 0 0;
+
+
+}
+
+
+/* prodact section css end */
